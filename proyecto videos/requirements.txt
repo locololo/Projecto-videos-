@@ -1,5 +1,5 @@
 Flask==3.0.3 
-scramp==1.4.4
 pg8000==1.31.2 
+scramp==1.4.4 
 python-dotenv==1.0.1 
-gunicorn
+gunicorn==22.0.0
